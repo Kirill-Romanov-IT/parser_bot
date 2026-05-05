@@ -5,6 +5,7 @@ venv/
 .venv/
 discovery/
 task/
+.claude/
 *.egg-info/
 dist/
 build/
