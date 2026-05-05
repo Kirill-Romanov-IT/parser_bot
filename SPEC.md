@@ -1,4 +1,4 @@
-# CLAUDE.md — Encar Parser (Тестовое задание OWI)
+# SPEC.md — Encar Parser (Тестовое задание OWI)
 
 ## Проект
 
@@ -96,7 +96,7 @@ encar-parser/
 │   ├── result_41443212.json
 │   └── result_41687040.json
 ├── METHOD.md              # Документация метода обхода защиты
-├── CLAUDE.md              # Этот файл
+├── SPEC.md                # Этот файл
 ├── README.md              # Инструкция запуска
 ├── requirements.txt
 ├── .env.example           # BOT_TOKEN=...

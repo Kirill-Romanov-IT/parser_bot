@@ -94,5 +94,5 @@ On error:
 ├── results/         # Test run outputs
 ├── discovery/       # API reconnaissance data
 ├── METHOD.md        # Technical approach documentation
-└── CLAUDE.md        # Task specification
+└── SPEC.md          # Task specification
 ```

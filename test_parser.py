@@ -1,4 +1,4 @@
-"""Test the parser against all three test URLs from CLAUDE.md."""
+"""Test the parser against all three test URLs."""
 
 import asyncio
 import json
